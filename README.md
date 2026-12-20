@@ -138,7 +138,7 @@ Through this assignment, I practised:
 This assignment provided practical exposure to MySQL DDL commands and database constraints. By following the complete sequence of creating, modifying, renaming, truncating, dropping, and recreating database objects, I gained a better understanding of database structure management and data integrity.
 
 
-# SQL Assignment 2 – Data Manipulation, Sorting, Grouping and Joins
+# SQL Assignment 2 – Data Manipulation, clauses, Grouping and Joins
 
 ## 1. Assignment Overview
 
