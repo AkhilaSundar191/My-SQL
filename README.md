@@ -136,3 +136,157 @@ Through this assignment, I practised:
 # Conclusion
 
 This assignment provided practical exposure to MySQL DDL commands and database constraints. By following the complete sequence of creating, modifying, renaming, truncating, dropping, and recreating database objects, I gained a better understanding of database structure management and data integrity.
+
+
+# SQL Assignment 2 – Data Manipulation, Sorting, Grouping and Joins
+
+## 1. Assignment Overview
+
+This assignment focuses on practising SQL queries using MySQL Workbench. It continues from Assignment 1, where the database and tables were created with appropriate constraints.
+
+The objective is to retrieve, filter, sort, group and analyse employee records using SQL commands. It also focuses on understanding relationships between tables through different types of JOIN operations.
+
+## 2. Tools and Technologies Used
+
+- Database: MySQL
+- IDE: MySQL Workbench
+- Query Language: SQL
+
+## 3. Assignment Execution – Step by Step
+
+### Step 1: Continue from Previous Assignment
+
+- Continued using the database and tables created in Assignment 1.
+- Used the existing Departments, Location and Employees tables.
+- Retained the table structures and constraints created previously.
+
+### Step 2: Insert Data into Tables (DML)
+
+Used INSERT INTO statements to populate the three tables.
+
+**Departments Table**
+- Inserted 13 department records.
+- Included departments such as Software Development, Marketing, Data Science, Finance, IT and Operations.
+
+**Location Table**
+- Inserted four location records:
+  - Chennai
+  - Bangalore
+  - Hyderabad
+  - Pune
+
+**Employees Table**
+- Inserted 30 employee records.
+- Included employee ID, name, gender, age, hire date, designation, department ID, location ID and salary.
+- Included a NULL value in the designation column to practise missing-value handling.
+
+### Step 3: Retrieve Distinct Values
+
+Used the DISTINCT keyword to retrieve unique salary values from the Employees table without displaying duplicates.
+
+### Step 4: Apply Column Aliases
+
+Used the AS keyword to provide alternative names for columns.
+
+- AGE was renamed as Employee_Age.
+- SALARY was renamed as Employee_Salary.
+
+### Step 5: Apply WHERE Clause and Operators
+
+- Retrieved employees earning more than ₹50,000 and hired before 1 January 2016.
+- Identified records with missing designations using IS NULL.
+- Prepared an UPDATE statement to replace the missing designation with 'Data Scientist'.
+
+### Step 6: Sorting Using ORDER BY
+
+Sorted employee records based on multiple conditions:
+
+- Department ID in ascending order.
+- Salary in descending order.
+
+### Step 7: Apply LIMIT
+
+Retrieved the first five employees hired during 2018 using date filtering, ORDER BY and LIMIT.
+
+### Step 8: Perform Aggregate Functions
+
+Practised aggregate functions to calculate employee statistics.
+
+- SUM(): Calculated the total salary of employees in the Finance department.
+- MIN(): Identified the minimum age among all employees.
+
+### Step 9: Perform GROUP BY Operations
+
+- Used MAX() to identify the maximum salary for each location.
+- Used AVG() to calculate the average salary for each designation containing the word 'Analyst'.
+- Grouped records based on location ID and designation.
+
+### Step 10: Apply HAVING Clause
+
+- Identified departments having fewer than three employees.
+- Identified locations where female employees had an average age below 30.
+- Used GROUP BY and HAVING to filter aggregated results.
+
+### Step 11: Perform INNER JOIN
+
+Combined the Employees and Departments tables.
+
+Retrieved:
+- Employee names.
+- Employee designations.
+- Corresponding department names.
+
+Displayed employees with matching department records.
+
+### Step 12: Perform LEFT JOIN
+
+Combined the Departments and Employees tables.
+
+- Retrieved all department names.
+- Calculated the total number of employees in each department.
+- Retained departments even when no employees were assigned.
+
+### Step 13: Perform RIGHT JOIN
+
+Combined the Employees and Location tables.
+
+- Retrieved all location IDs and location names.
+- Displayed employee names assigned to each location.
+- Retained locations without employees, displaying NULL for employee names.
+
+## 4. SQL Concepts Practised
+
+| SQL Concept | Functions / Commands |
+|---|---|
+| Data Retrieval | SELECT |
+| Unique Records | DISTINCT |
+| Column Aliases | AS |
+| Filtering | WHERE, AND, LIKE, IS NULL |
+| Data Modification | UPDATE, SET |
+| Sorting | ORDER BY, ASC, DESC |
+| Limiting Records | LIMIT |
+| Aggregate Functions | SUM(), MIN(), MAX(), AVG(), COUNT() |
+| Grouping | GROUP BY, HAVING |
+| Table Joins | INNER JOIN, LEFT JOIN, RIGHT JOIN |
+
+## 5. Learning Outcomes
+
+Through this assignment, I gained practical experience in:
+
+- Inserting multiple records into relational database tables.
+- Retrieving distinct values and applying column aliases.
+- Filtering records using conditions and comparison operators.
+- Identifying and updating missing values.
+- Sorting records using multiple columns.
+- Applying aggregate functions to calculate employee statistics.
+- Grouping records and filtering grouped results.
+- Understanding relationships between multiple tables.
+- Retrieving matching and unmatched records using different JOIN operations.
+- Understanding how NULL values are handled in SQL queries.
+
+## 6. Conclusion
+
+This assignment provided hands-on experience in SQL data manipulation, retrieval, sorting, grouping and joining operations using MySQL Workbench.
+
+By working with the Departments, Location and Employees tables, I developed a better understanding of relational databases and learned how to retrieve meaningful information using SQL queries.
+
